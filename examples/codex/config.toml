@@ -1,0 +1,3 @@
+[mcp_servers.seneca]
+url = "https://api.nautilus.finance/mcp"
+bearer_token_env_var = "SENECA_API_KEY"

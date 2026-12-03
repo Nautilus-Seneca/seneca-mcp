@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "seneca": {
+      "type": "http",
+      "url": "https://api.nautilus.finance/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SENECA_API_KEY}"
+      }
+    }
+  }
+}
