@@ -2,7 +2,7 @@
 
 Seneca MCP connects frontier reasoning models, coding agents, quantitative systems, and financial applications to probabilistic market intelligence from Nautilus Labs.
 
-[Website](https://nautilus.finance) · [Request Early Access](https://nautilus.finance/apply) · [Contact](mailto:contact@nautilus.finance)
+[Website](https://nautilus.finance) · [Request Early Access](https://nautilus.finance/apply) · [Developer Community](https://github.com/orgs/Nautilus-Seneca/discussions) · [Contact](mailto:contact@nautilus.finance)
 
 ## Get started
 
@@ -49,6 +49,21 @@ Bitcoin, Ethereum and Solana forecasts are published once per hourly bar, normal
 | [Agent workflows](workflows/README.md) | Market research, calibration and risk analysis |
 | [Troubleshooting](docs/troubleshooting.md) | Connection and authentication diagnostics |
 | [Forecast examples](https://github.com/Nautilus-Seneca/forecast-examples) | Forecast data and evaluation examples |
+
+## Developer community & support
+
+Join the [Nautilus Labs developer community](https://github.com/orgs/Nautilus-Seneca/discussions) for integration questions, quantitative research, forecast interpretation and projects built with Seneca.
+
+| Resource | Purpose |
+| :--- | :--- |
+| [Developer support & troubleshooting](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/11) | Authentication, connectivity, credits and diagnostic guidance |
+| [Claude Code discussion](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/2) | Terminal integration and research prompts |
+| [OpenAI & Codex discussion](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/3) | Reasoning agents and coding workflows |
+| [Forecast intelligence](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/4) | Understanding probabilistic forecast objects |
+| [Built with Seneca](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/7) | Share applications, research and integrations |
+| [Feature requests](https://github.com/Nautilus-Seneca/seneca-mcp/discussions/10) | Suggest new capabilities and developer resources |
+
+For reproducible repository bugs, open an [issue](https://github.com/Nautilus-Seneca/seneca-mcp/issues). For general integration questions, start a [discussion](https://github.com/orgs/Nautilus-Seneca/discussions). Remove credentials and confidential data before posting.
 
 ## Agent skills & context
 
